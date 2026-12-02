@@ -48,4 +48,4 @@ python3 game.py
 | `fatal: not a git repository` | Run `cd TinyGame` first |
 | GUI does not open | pygame needs a desktop display (it won't work over plain SSH) |
 
-#### Your Name
+#### Dai Shangxi
